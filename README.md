@@ -1,11 +1,35 @@
-<div align="center">
+# Rathvel Alpine Resort & Spa
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A modern luxury Swiss mountain resort website featuring wellness, dining, and alpine adventures.
 
-  <h1>Built with AI Studio</h2>
+## Tech Stack
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **React 19**
+- **Vite**
+- **Tailwind CSS**
+- **Motion (Framer Motion)**
+- **Lucide React Icons**
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Getting Started
 
-</div>
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+4. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## Deployment
+
+This project is configured for easy deployment on **Netlify**.
+
+1. Push this code to a GitHub repository.
+2. Connect the repository to Netlify.
+3. Netlify will automatically detect the settings in `netlify.toml` and deploy your site.
